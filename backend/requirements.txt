@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+yfinance
+transformers
+torch
+requests
+python-dotenv
+finnhub-python
